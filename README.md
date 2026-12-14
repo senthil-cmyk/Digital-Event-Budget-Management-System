@@ -26,6 +26,23 @@ A modular, client-side web application for planning, tracking, and analyzing eve
 
 ---
 
+## System Flowchart
+
+```mermaid
+flowchart TD
+    A["01: Login / Register (Auth)"] --> B["01: Dashboard"]
+    B --> C["02: Event Management"]
+    B --> D["03: Budget & Expense Tracker"]
+    B --> E["04: Vendor Management"]
+    B --> F["05: Reports & Analytics"]
+    C -->|"debs_events (localStorage)"| D
+    D -->|"debs_expenses (localStorage)"| F
+    E -->|"debs_vendors (localStorage)"| D
+    F --> G["Print / Save PDF Report"]
+```
+
+---
+
 ## How to Run
 
 1. Clone the repository:
